@@ -1,0 +1,1 @@
+Alter User [username] identified by [new password] replace [old password]
